@@ -22,11 +22,11 @@ LOCAL_STATIC_JAVA_LIBRARIES := \
     com.android.phone.shared \
     com.android.services.telephony.common \
     com.android.vcard \
+    android-common \
     guava \
     android-support-v13 \
     android-support-v4 \
     android-ex-variablespeed \
-    google-common \
     libphonenumber \
     libgeocoding
 
